@@ -1,0 +1,72 @@
+{
+  "valid": [
+    {
+      "email": "user@example.com",
+      "password": "StrongPass123!"
+    },
+    {
+      "email": "hello.world@domain.co",
+      "password": "Pa$$w0rd!"
+    },
+    {
+      "email": "test123@gmail.com",
+      "password": "abcDEF123"
+    },
+    {
+      "email": "admin@site.net",
+      "password": "Admin@2023"
+    },
+    {
+      "email": "contact@company.org",
+      "password": "SecurePass!456"
+    }
+  ],
+  "invalid": [
+    {
+      "email": "222",
+      "password": "StrongPass123!",
+      "error": "Email must contain '@'"
+    },
+    {
+      "email": "user@",
+      "password": "StrongPass123!",
+      "error": "Email domain missing"
+    },
+    {
+      "email": "user@example.com",
+      "password": "",
+      "error": "Password is required"
+    },
+    {
+      "email": "",
+      "password": "StrongPass123!",
+      "error": "Email is required"
+    },
+    {
+      "email": "invalid@domain",
+      "password": "123",
+      "error": "Password too weak"
+    },
+    {
+      "email": "user@.com",
+      "password": "StrongPass123!",
+      "error": "Invalid email format"
+    },
+    {
+      "email": "user@domain.com",
+      "password": "     ",
+      "error": "Password cannot be blank spaces"
+    },
+    {
+      "email": "user@domain.com",
+      "password": "<script>alert(1)</script>",
+      "error": "Invalid characters in password"
+    },
+    {
+      "email": "user@domain.com",
+      "password": "' OR '1'='1",
+      "error": "SQL injection detected"
+    }
+  ]
+}
+

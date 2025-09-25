@@ -1,0 +1,141 @@
+{
+  "valid": [
+    {
+      "email": "newuser@example.com",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "StrongPass123!"
+    },
+    {
+      "email": "hello.world@domain.co",
+      "firstName": "Linh",
+      "lastName": "Trần",
+      "password": "Pa$$w0rd!"
+    },
+    {
+      "email": "test123@gmail.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "abcDEF123"
+    },
+    {
+      "email": "admin@site.net",
+      "firstName": "Admin",
+      "lastName": "Root",
+      "password": "Admin@2023"
+    },
+    {
+      "email": "contact@company.org",
+      "firstName": "Support",
+      "lastName": "Team",
+      "password": "SecurePass!456"
+    }
+  ],
+  "invalid": [
+    {
+      "email": "",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "StrongPass123!",
+      "error": "Email is required"
+    },
+    {
+      "email": "user@",
+      "firstName": "Linh",
+      "lastName": "Trần",
+      "password": "Pa$$w0rd!",
+      "error": "Email domain missing"
+    },
+    {
+      "email": "user@.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "abcDEF123",
+      "error": "Invalid email format"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "",
+      "lastName": "Phạm",
+      "password": "abcDEF123",
+      "error": "First name is required"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "",
+      "password": "abcDEF123",
+      "error": "Last name is required"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "",
+      "error": "Password is required"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "123",
+      "error": "Password too weak"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "     ",
+      "error": "Password cannot be blank spaces"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "<script>alert(1)</script>",
+      "error": "Invalid characters in password"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "' OR '1'='1",
+      "error": "SQL injection detected"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh123",
+      "lastName": "Phạm",
+      "password": "StrongPass123!",
+      "error": "First name must not contain numbers"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm@",
+      "password": "StrongPass123!",
+      "error": "Last name must not contain symbols"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "password",
+      "error": "Password must contain a number or symbol"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "PASSWORD123",
+      "error": "Password must contain lowercase letters"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Minh",
+      "lastName": "Phạm",
+      "password": "pass123",
+      "error": "Password must contain uppercase letters"
+    }
+  ]
+}

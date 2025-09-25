@@ -1,0 +1,174 @@
+{
+  "invalid": [
+    {
+    "email": "     ",
+    "firstName": "     ",
+    "lastName": "     ",
+    "password": "     ",
+    "error": "Please fill in all fields"
+    },
+    {
+      "email": "     ",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "StrongPass123!",
+      "error": "Email cannot be blank spaces"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "     ",
+      "lastName": "Nguyễn",
+      "password": "StrongPass123!",
+      "error": "First name cannot be blank spaces"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Khuê",
+      "lastName": "     ",
+      "password": "StrongPass123!",
+      "error": "Last name cannot be blank spaces"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "     ",
+      "error": "Password cannot be blank spaces"
+    },
+    {
+      "email": " user@example.com ",
+      "firstName": " Khuê ",
+      "lastName": " Nguyễn ",
+      "password": " Test@1234 ",
+      "error": "Fields must not contain leading or trailing spaces"
+    },
+    {
+      "email": "user @example.com",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "Test@1234",
+      "error": "Email contains invalid space"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "K h u ê",
+      "lastName": "Nguyễn",
+      "password": "Test@1234",
+      "error": "First name contains invalid spacing"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Khuê",
+      "lastName": "Ng u y ễ n",
+      "password": "Test@1234",
+      "error": "Last name contains invalid spacing"
+    },
+    {
+      "email": "user@example.com",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "T e s t @ 1 2 3 4",
+      "error": "Password contains invalid spacing"
+    },
+    {
+      "email": "w",
+      "firstName": " ",
+      "lastName": " ",
+      "password": "StrongPass123!",
+      "error": "Email cannot be blank spaces"
+    }
+  ],
+  "valid": [
+    {
+      "email": "  user@example.com  ",
+      "firstName": "Minh Nhật",
+      "lastName": "Nguyễn Văn",
+      "password": "Test@1234"
+    },
+    {
+      "email": "hello.world@domain.co",
+      "firstName": "Linh Hà",
+      "lastName": "Trần Thị",
+      "password": "Pa$$ w0rd!"
+    },
+    {
+      "email": "newbie@site.net",
+      "firstName": "An",
+      "lastName": "Lê Hoàng",
+      "password": "Secure Pass456!"
+    },
+    {
+      "email": "contact@company.org",
+      "firstName": "Support Team",
+      "lastName": "Customer Success",
+      "password": "My Password 2025!"
+    },
+    {
+      "email": "  khue@demo.vn ",
+      "firstName": "Khuê",
+      "lastName": "Nguyễn",
+      "password": "Space Inside 123"
+    },
+    {
+      "email": "user.name+tag@domain.com",
+      "firstName": "Nguyễn Văn",
+      "lastName": "A",
+      "password": "Pass With Space!"
+    },
+    {
+      "email": "user@sub.domain.com",
+      "firstName": "Trần Quốc",
+      "lastName": "Bảo",
+      "password": "1234 Secure!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Lê Thị",
+      "lastName": "Thu Hà",
+      "password": "Password With Space"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Đặng",
+      "lastName": "Thị Hồng Nhung",
+      "password": "Welcome 2025!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Phạm Văn",
+      "lastName": "Cường",
+      "password": "This Is Valid 123"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Nguyễn",
+      "lastName": "Thị Kim Oanh",
+      "password": "Let Me In 456!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Bùi",
+      "lastName": "Thị Xuân Mai",
+      "password": "Open Sesame 789!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Trương",
+      "lastName": "Minh Tuấn",
+      "password": "Space Pass 321!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Hoàng",
+      "lastName": "Anh Dũng",
+      "password": "Valid Password 999!"
+    },
+    {
+      "email": "user@domain.com",
+      "firstName": "Nguyễn",
+      "lastName": "Thị Bích Ngọc",
+      "password": "Clean Entry 2025!"
+    }
+  ]
+}
+
